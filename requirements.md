@@ -1,4 +1,4 @@
-# Civic Proof AI (Praman) - Requirements Document
+# Civic Proof AI (Tark) - Requirements Document
 
 ## Executive Summary
 
