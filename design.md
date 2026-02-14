@@ -1,4 +1,4 @@
-# Civic Proof AI (Praman) - System Design Document
+# Civic Proof AI (Tark) - System Design Document
 
 ## 1. System Architecture Overview
 
